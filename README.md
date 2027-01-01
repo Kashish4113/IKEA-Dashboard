@@ -29,3 +29,10 @@ Demo data taken from online sources, used for learning and portfolio purposes on
 - **Frequency:** how often they purchased
 - **Monetary:** how much they spent
 - Customer segments such as loyal, at-risk and lost customers
+
+## IKEA Sales Dashboard
+## Dashboard Preview
+
+click here to view the complete IKEA Dashoard
+(file:///C:/Users/Arpit%20Katiyar/Downloads/IKEA%20Dashboard.pdf)
+(IKEA Dashboard.pdf)
